@@ -1,10 +1,10 @@
 # Bitcoin mining calculator #
 
 ## Team Members ##
-*Ivor Wallace, *
-*Owais Master, *
-*Talib Shaikh, *
-*D. Rafael Hermoso, *
+* Ivor Wallace, 
+* Owais Master, 
+* Talib Shaikh, 
+* D. Rafael Hermoso 
 
 ## Project description ##
 Our project will use a bitcoin API from blockchain.com to track the hashrate of the bitcoin network. the hashrate translates directly into mining difficulty, which translates into how much electricity will be needed to mine 1 bitcoin. 
@@ -15,8 +15,8 @@ The UX/UI will prompt the user to input their location, and desired model of min
 
 ## APIs Used ##
 * https://www.blockchain.com/api
-*https://developer.nrel.gov/api/cleap/v1/cities
-*https://developer.nrel.gov/api/cleap/v1/energy_expenditures_and_ghg_by_sector
+* https://developer.nrel.gov/api/cleap/v1/cities
+* https://developer.nrel.gov/api/cleap/v1/energy_expenditures_and_ghg_by_sector
 
 ## Task breakdown ##
 1. capture user data (location and model of bitcoin miner).
