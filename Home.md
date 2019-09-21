@@ -1,10 +1,10 @@
 # Bitcoin mining calculator #
 
 ## Team Members ##
-*Ivor Wallace*
-*Owais Master*
-*Talib Shaikh*
-*D. Rafael Hermoso*
+*Ivor Wallace, *
+*Owais Master, *
+*Talib Shaikh, *
+*D. Rafael Hermoso, *
 
 ## Project description ##
 Our project will use a bitcoin API from blockchain.com to track the hashrate of the bitcoin network. the hashrate translates directly into mining difficulty, which translates into how much electricity will be needed to mine 1 bitcoin. 
