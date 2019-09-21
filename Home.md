@@ -21,6 +21,11 @@ The UX/UI will prompt the user to input their location, and desired model of min
 ## Task breakdown ##
 1. capture user data (location and model of bitcoin miner).
 2. the users submitted location data is used in the AJAX call to https://developer.nrel.gov/api/cleap/v1/cities to pull their local utility data.
-3. that call forwards to this API https://developer.nrel.gov/api/cleap/v1/energy_expenditures_and_ghg_by_sector to retrieve the megawatt cost, which we divide by 1000 to get the kilowatt hour cost. 
+3. that call forwards to this API https://developer.nrel.gov/api/cleap/v1/energy_expenditures_and_ghg_by_sector to retrieve the megawatt cost, which we divide by 1000 to get the kilowatt hour cost for the user in their district. 
 4. using the captured user data on the model of miner they are using, the cost to run their miner in their utility district is compared to the current hash-rate of the bitcoin network. 
-5. the higher the hash-rate, the more kilowatt hours required to mine 1 btc, the lower the hash rate, the lower the kilowatt hours. using an equation (yet to be written, or google foo'd) we will determine an approximation of the amount of kilowatt hours required for the user to mine 1 bitcoin, and what that will cost them. 
+5. the higher the hash-rate, the more kilowatt hours required to mine 1 btc, the lower the hash rate, the lower the kilowatt hours. using an equation (yet to be written, or google foo'd) we will determine an approximation of the amount of kilowatt hours required for the user to mine 1 bitcoin, and what that will cost them if they are using their local utility company.
+6. in a bar graph, we will display this value, alongside the values of alternative energy sources like wind, solar, and natural gas, using these three API's: 
+A)#
+B)#
+C)#
+ 
